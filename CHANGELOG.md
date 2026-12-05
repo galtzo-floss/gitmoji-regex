@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [2.0.18] - 2026-12-05
+
+- TAG: [v2.0.18][2.0.18t]
+- COVERAGE: 100.00% -- 58/58 lines in 3 files
+- BRANCH COVERAGE: 100.00% -- 4/4 branches in 3 files
+- 100.00% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 51 project files since the last release:
   - code and tests (2)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [2.0.17] - 2026-11-17
 
@@ -490,7 +501,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.17...HEAD
+[Unreleased]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.18...HEAD
+[2.0.18]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.17...v2.0.18
+[2.0.18t]: https://github.com/galtzo-floss/gitmoji-regex/releases/tag/v2.0.18
 [2.0.17]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.16...v2.0.17
 [2.0.17t]: https://github.com/galtzo-floss/gitmoji-regex/releases/tag/v2.0.17
 [2.0.16]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.15...v2.0.16
