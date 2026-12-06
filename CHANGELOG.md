@@ -22,9 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 20 project files since the last release:
-  - workflows (20)
-
 ### Deprecated
 
 ### Removed
@@ -32,6 +29,18 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [2.0.19] - 2026-12-05
+
+- TAG: [v2.0.19][2.0.19t]
+- COVERAGE: 100.00% -- 58/58 lines in 3 files
+- BRANCH COVERAGE: 100.00% -- 4/4 branches in 3 files
+- 100.00% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 20 project files since the last release:
+  - workflows (20)
 
 ## [2.0.18] - 2026-12-05
 
@@ -504,7 +513,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.18...HEAD
+[Unreleased]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.19...HEAD
+[2.0.19]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.18...v2.0.19
+[2.0.19t]: https://github.com/galtzo-floss/gitmoji-regex/releases/tag/v2.0.19
 [2.0.18]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.17...v2.0.18
 [2.0.18t]: https://github.com/galtzo-floss/gitmoji-regex/releases/tag/v2.0.18
 [2.0.17]: https://github.com/galtzo-floss/gitmoji-regex/compare/v2.0.16...v2.0.17
